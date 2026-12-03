@@ -1,0 +1,10 @@
+# 恒生科技 / 恒生指数次日预判 walk-forward 回测 — 依赖
+# 已验证可安装的版本 (Python 3.12, 2026-12-02 实测)。
+# mapie 为可选依赖:方法 (C) 的 ACI 按配方直接实现,未调用 MAPIE;
+# 列出它是为了将来对照 MAPIE 的实现时版本一致。
+pandas==2.1.4
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.9.1
+arch==9.0.0
+mapie==1.6.0

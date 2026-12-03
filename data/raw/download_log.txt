@@ -1,0 +1,14 @@
+YFINANCE ^ ^HSI: EMPTY/FAILED
+YFINANCE ^ ^HSTECH: EMPTY/FAILED
+akshare version: 1.20.73
+AKSHARE index_hk_hist_em(HSI): FAILED: AttributeError: module 'akshare' has no attribute 'index_hk_hist_em'；相近的接口：index_zh_hist_em、index_hk_spot_em、index_zh_hist_min_em。可用 ak.search("关键词") 查找接口
+AKSHARE index_hk_hist_em(HSTECH): FAILED: AttributeError: module 'akshare' has no attribute 'index_hk_hist_em'；相近的接口：index_zh_hist_em、index_hk_spot_em、index_zh_hist_min_em。可用 ak.search("关键词") 查找接口
+YFINANCE ES=F: EMPTY/FAILED
+YFINANCE NQ=F: EMPTY/FAILED
+YFINANCE 000300.SS: EMPTY/FAILED
+YFINANCE USDCNH=X: EMPTY/FAILED
+AKSHARE index_hk_hist_em(VHSI): FAILED: AttributeError: module 'akshare' has no attribute 'index_hk_hist_em'；相近的接口：index_zh_hist_em、index_hk_spot_em、index_zh_hist_min_em。可用 ak.search("关键词") 查找接口
+AKSHARE index_hk_hist_em(HSIV): FAILED: AttributeError: module 'akshare' has no attribute 'index_hk_hist_em'；相近的接口：index_zh_hist_em、index_hk_spot_em、index_zh_hist_min_em。可用 ak.search("关键词") 查找接口
+AKSHARE stock_hsgt_hist_em(南向资金): FAILED: TypeError: stock_hsgt_hist_em() got an unexpected keyword argument 'start_date'
+AKSHARE stock_hsgt_hist_em(沪港通): FAILED: TypeError: stock_hsgt_hist_em() got an unexpected keyword argument 'start_date'
+AKSHARE stock_hsgt_hist_em(深港通): FAILED: TypeError: stock_hsgt_hist_em() got an unexpected keyword argument 'start_date'
